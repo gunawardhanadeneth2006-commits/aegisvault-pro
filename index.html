@@ -14,8 +14,8 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="AegisVault Pro">
     <meta name="application-name" content="AegisVault Pro">
-    <link id="dynamic-manifest-link" rel="manifest">
-    <link id="apple-touch-icon-link" rel="apple-touch-icon">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="/icon.jpg">
     <title>AegisVault Pro | Zero-Knowledge Enterprise Privacy & Utility Suite</title>
 
     <!-- Google Fonts: Inter, JetBrains Mono & Noto Sans Sinhala -->
@@ -3463,12 +3463,15 @@ All workflows, image enhancements, OCR scans, QR codes, and PDF exports run 100%
 
         window.onload = function () {
             buildOfficialAegisEmblemDataUrl(128);
-            initUltraOfflinePWA();
+            
             renderCustomQR();
             generateSecurePassword();
             updateDocStats();
             renderPdfImageQueue();
         };
+        if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('/sw.js');
+}
     </script>
 </body>
 </html>
