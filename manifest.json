@@ -1,15 +1,25 @@
 {
+  "id": "/?source=pwa",
   "name": "AegisVault Pro v5.0 — Offline AI & Privacy Suite",
   "short_name": "AegisVault Pro",
+  "description": "100% Client-Side Offline Image Compressor, Lifetime QR Generator, Password Vault, Exam A4 OCR Scanner & PDF Studio.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0b1120",
   "theme_color": "#0f172a",
+  "orientation": "any",
   "icons": [
     {
       "src": "https://flaticon.com",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://flaticon.com",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
