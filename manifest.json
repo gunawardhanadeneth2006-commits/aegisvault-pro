@@ -1,0 +1,15 @@
+{
+  "name": "AegisVault Pro v5.0 — Offline AI & Privacy Suite",
+  "short_name": "AegisVault Pro",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
