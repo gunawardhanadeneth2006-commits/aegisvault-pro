@@ -1,13 +1,14 @@
 {
-  "id": "/?source=pwa",
-  "name": "AegisVault Pro v5.0 — Offline AI & Privacy Suite",
-  "short_name": "AegisVault Pro",
-  "description": "100% Client-Side Offline Image Compressor, Lifetime QR Generator, Password Vault, Exam A4 OCR Scanner & PDF Studio.",
+  "name": "AegisVault Pro",
+  "short_name": "AegisVault",
+  "description": "Zero-Knowledge Enterprise Privacy & Utility Suite: PDF Generator, QR Maker, Image Compressor, OCR Scanner & Password Vault.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#0b1120",
-  "theme_color": "#0f172a",
   "orientation": "any",
+  "background_color": "#070B14",
+  "theme_color": "#070B14",
+  "categories": ["utilities", "productivity", "security"],
   "icons": [
     {
       "src": "/icon-192.png",
@@ -19,13 +20,7 @@
       "src": "/app-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
-    }
-  ]
-}
-
-      "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
