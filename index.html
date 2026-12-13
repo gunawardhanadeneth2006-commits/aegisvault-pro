@@ -390,12 +390,6 @@
                     </svg>
                     <span id="view-mode-label" data-i18n="allToolsBtn">All 5 Tools</span>
                 </button>
-
-                <!-- Bilingual Language Toggle (EN / සිංහල) -->
-                <div class="flex items-center p-0.5 rounded-xl bg-slate-900 border border-sky-400/20">
-                    <button id="lang-en" onclick="setLanguage('en')" class="px-2 py-1 rounded-lg text-xs font-semibold transition bg-sky-500 text-slate-950">EN</button>
-                    <button id="lang-si" onclick="setLanguage('si')" class="px-2 py-1 rounded-lg text-xs font-semibold transition text-slate-300 hover:text-white">සිංහල</button>
-                </div>
             </div>
         </div>
     </header>
@@ -1199,7 +1193,7 @@ All workflows, image enhancements, OCR scans, QR codes, and PDF exports run 100%
 
     <script>
         // =========================================================================
-        // 1. BILINGUAL DICTIONARY (EN & සිංහල) + PORTFOLIO-SYNCED FOOTER MODALS
+        // 1. BILINGUAL DICTIONARY (EN ) + PORTFOLIO-SYNCED FOOTER MODALS
         // =========================================================================
         const i18n = {
             en: {
@@ -1282,88 +1276,8 @@ All workflows, image enhancements, OCR scans, QR codes, and PDF exports run 100%
                 footerPrivacy: "Privacy Policy",
                 footerContact: "Contact",
                 footerNote: "100% Free, Unlimited & Zero-Server Worldwide. All files stay strictly in local device memory."
-            },
-            si: {
-                brandSub: "100% ආරක්ෂිත පෞද්ගලිකත්වය සුරකින වෙබ් මෙවලම් එකතුව",
-                secBadge: "100% Client-Side • Zero-Server • Super Security",
-                pwaInstallBtn: "Offline App දාගන්න",
-                pwaInstalledBtn: "Offline App සූදානම්",
-                fsEditorTitle: "Full-Screen Photo Editor & Crop Studio",
-                fsApplyBtn: "Apply (යොදන්න)",
-                fsDiscardBtn: "Discard (ඉවත් කරන්න)",
-                fitScreenBtn: "1-Screen Fit",
-                fullPageBtn: "Full Scroll",
-                allToolsBtn: "මෙවලම් 5ම පෙන්වන්න",
-                singleTabBtn: "වෙන වෙනම පෙන්වන්න",
-                heroTitle: "අතිශය ආරක්ෂිත සහ වේගවත් ව්‍යාපාරික මෙවලම් පද්ධතිය",
-                heroDesc: "සීමාවකින් තොරව භාවිතා කළ හැක. කිසිදු ඡායාරූපයක් හෝ දත්තයක් Server වෙත Upload නොවේ.",
-                navImgTitle: "Image Compressor",
-                navImgSub: "MB 80% දක්වා අඩු කරන්න",
-                navQrTitle: "Lifetime QR + Logo",
-                navQrSub: "Custom & preset logos",
-                navPwdTitle: "Password Vault",
-                navPwdSub: "Crack-time & generator",
-                navScanTitle: "Ultra AI Doc & OCR",
-                navScanSub: "Crop, Filter & Exam A4",
-                navPdfTitle: "Super A4 PDF Studio",
-                navPdfSub: "Limitless JPG/PNG & Doc",
-                imgHeader: "Zero-Upload Smart Image Compressor",
-                imgDesc: "ගුණාත්මකභාවය රැකගෙන ඡායාරූප ප්‍රමාණය අඩු කර ක්ෂණිකව Download කරන්න.",
-                localOnly: "ඔබේ RAM තුළ පමණක් සැකසේ",
-                dropTitle: "ඡායාරූපයක් තෝරන්න හෝ මෙතැනට ඇද දමන්න",
-                dropSub: "JPG, PNG, WEBP • සීමාවන් නැත",
-                qualityLabel: "ගුණාත්මකභාවය (Quality)",
-                formatLabel: "ගොනු වර්ගය (Format)",
-                resizeLabel: "උපරිම පළල (Max Width)",
-                downloadImgBtn: "සැකසූ ඡායාරූපය Download කරන්න",
-                origSize: "මුල් ප්‍රමාණය",
-                compSize: "අඩු කළ ප්‍රමාණය",
-                savedSize: "ඉතිරි වූ ප්‍රමාණය",
-                imgPreviewWait: "සජීවී පෙරදසුන බැලීමට ඡායාරූපයක් තෝරන්න",
-                qrHeader: "Lifetime Free Custom QR Code Generator",
-                qrDesc: "කැමති Logo එකක් (Upload හෝ Preset) මැදට යොදා කිසිදා කල් ඉකුත් නොවන QR සාදන්න.",
-                qrPermBadge: "කිසිදා කල් ඉකුත් නොවේ",
-                qrLogoTitle: "QR මැද Logo එක (Upload හෝ Preset)",
-                qrDataLabel: "වෙබ් ලිපිනය (URL) හෝ තොරතුරු",
-                qrFgColor: "QR වර්ණය",
-                qrBgColor: "පසුබිම් වර්ණය",
-                qrSizeLabel: "PNG විභේදනය",
-                qrEccLabel: "දෝෂ නිවැරදි කිරීම",
-                brandThemes: "වර්ණ තේමාවන්:",
-                liveQrPreview: "සජීවී Logo QR පෙරදසුන",
-                downloadQrBtn: "High-Res PNG Download කරන්න",
-                pwdHeader: "Zero-Knowledge Cyber Password Analyzer & Generator",
-                pwdDesc: "Crack Time පරීක්ෂා කර අතිශය ආරක්ෂිත Passwords සහ Passphrases සාදන්න.",
-                analyzerTitle: "Crack Time සහ ආරක්ෂිත බව පරීක්ෂා කිරීම",
-                crackTimeLabel: "හැකර් කෙනෙකුට කැඩීමට ගතවන ඇස්තමේන්තුගත කාලය",
-                generatorTitle: "අතිශය ආරක්ෂිත Password සාදන්නා",
-                pwdLenLabel: "මුරපදයේ දිග (Length)",
-                genNewBtn: "නව Password එකක් සාදන්න",
-                copyKeyBtn: "Copy කරගන්න",
-                scanHeader: "Ultra Power AI Scanner • OCR Text PDF & Exam A4 Clean PDF",
-                scanDesc: "ඡායාරූප එකින් එක Full-Screen Edit, Crop සහ Filter කර A4 Picture PDF හෝ OCR Text PDF ලෙස ගන්න.",
-                scanBadge: "Ultra AI • කළු නොවන A4 Print",
-                scanDropTitle: "PNG / JPG Exam හෝ Document ඡායාරූප තෝරන්න (1 හෝ 60+)",
-                scanDropSub: "සෑම ඡායාරූපයක්ම Full-Screen Crop, Rotate සහ Filter කර A4 සඳහා සකසන්න",
-                scanPresetLabel: "Ultra Power AI Filter Mode",
-                scanThresholdLabel: "කඩදාසියේ සුදු බව",
-                dlPicPdfBtn: "Picture PDF (A4) Download",
-                dlTextPdfBtn: "Scan & Text PDF Download",
-                scanPreviewTitle: "සජීවී Photo Editor සහ පෙරදසුන",
-                ocrTextAreaLabel: "Scan කළ Text (Text PDF සෑදීමට පෙර සංස්කරණය කළ හැක)",
-                pdfHeader: "Super A4 PDF Studio • Limitless JPG/PNG & Document Creator",
-                pdfDesc: "සීමාවකින් තොරව JPG හෝ PNG ඡායාරූප එක් කර Super Quality A4 PDF හෝ Text PDF සාදන්න.",
-                multiImgPdfTitle: "Limitless JPG / PNG → Super Quality A4 PDF",
-                multiImgPdfSub: "50, 60 හෝ ඊට වැඩි JPG/PNG ඡායාරූප එකවර select කර එක් කරන්න. සෑම පිටුවක්ම Super Quality A4 PDF ලෙස සැකසේ.",
-                addImagesBtn: "+ JPG / PNG එක් කරන්න",
-                exportImgPdfBtn: "Super Quality A4 PDF Download",
-                queueEmptyText: "තවම ඡායාරූප එක් කර නැත. JPG/PNG ගොනු එක් කර Multi-Page A4 PDF සාදන්න.",
-                downloadPdfBtn: "Print-Ready PDF Download කරන්න",
-                footerAbout: "About Us (අප ගැන)",
-                footerPrivacy: "Privacy Policy (පෞද්ගලිකත්ව ප්‍රතිපත්තිය)",
-                footerContact: "Contact (සම්බන්ධ වන්න)",
-                footerNote: "100% නොමිලේ, සීමාවකින් තොරව සහ Zero-Server ආරක්ෂාවෙන්."
             }
+
         };
 
         let currentLang = 'en';
